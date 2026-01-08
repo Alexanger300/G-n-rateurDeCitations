@@ -1,0 +1,49 @@
+:root{
+    --primary-color: #3498db;
+    --secondary-color: #2ecc71;
+    --another-color: #000000;
+    --font-color: #333333;
+    --background-color:linear-gradient(135deg, #f5f7fa, #7ba4e5);
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    color: var(--font-color);
+    background: var(--background-color);
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin: auto;
+    border: #2ecc71 2px solid;
+    min-height: 100vh;
+    overflow: hidden;
+    text-align: center;
+}
+
+.button{
+
+    background-color: var(--primary-color);
+    color: white;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.button:hover {
+    background-color: var(--secondary-color);
+    transition: 0.5s ease;
+}
+
+.quote-box {
+    background: rgba(255, 255, 255, 0.8);
+    border-radius: 10px;
+    padding: 20px;
+    height: 300px;
+    max-width: 600px;
+    margin: 50px auto;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
